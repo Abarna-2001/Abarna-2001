@@ -1,20 +1,7 @@
 
 # Hi, I'm Abarna Annadurai 👋
 
-### Data Analyst | MSc Big Data Analytics | Python |  R  | SQL | Machine Learning
-
-I'm a Data and Analytics professional with an MSc in Big Data Analytics from Sheffield Hallam University and approximately 1.5 years of professional experience as a Trainee Decision Scientist at Mu Sigma.
-
 I enjoy exploring data, identifying patterns, building analytical solutions and translating information into meaningful insights.
-
-## 🛠️ Technical Skills
-
-- **Programming:** Python, R, SQL
-- **Data Analysis:** Pandas, NumPy, EDA, Data Cleaning, Statistical Analysis
-- **Machine Learning:** Scikit-learn, TensorFlow/Keras, Regression, Classification, Time-Series Forecasting
-- **Big Data:** Hadoop, HDFS, Apache Hive, PySpark, Azure Databricks
-- **Visualisation:** Tableau, Power BI, Matplotlib, Seaborn
-- **Tools:** Jupyter Notebook, Git, Microsoft Excel
 
 ## 🚀 Featured Projects
 
@@ -74,15 +61,6 @@ I enjoy exploring data, identifying patterns, building analytical solutions and 
 
 🔗 [View Project](https://github.com/Abarna-2001/Stroke_Prediction)
 
-## 🎓 Education
-
-- **MSc Big Data Analytics** – Sheffield Hallam University, United Kingdom
-- **B.E. Computer Science and Engineering** – Sri Krishna College of Technology, India
-
-## 💼 Professional Experience
-
-- **Trainee Decision Scientist** – Mu Sigma
-- **Clearing Student Operator** – Sheffield Hallam University
 
 Interested in Data Analytics, Business Intelligence, Machine Learning and Data Science opportunities.
 
