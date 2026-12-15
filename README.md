@@ -61,9 +61,6 @@ I enjoy exploring data, identifying patterns, building analytical solutions and 
 
 🔗 [View Project](https://github.com/Abarna-2001/Stroke_Prediction)
 
-
-Interested in Data Analytics, Business Intelligence, Machine Learning and Data Science opportunities.
-
 ---
 
 ⭐ *Thank you for visiting my profile! Feel free to explore my repositories and connect with me.*
